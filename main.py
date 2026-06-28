@@ -4,7 +4,7 @@ from fastapi.responses import JSONResponse
 from uuid import uuid4
 import time
 
-EMAIL = "nagaisenthilnathan@gmail.com"
+EMAIL = "23f3003841@ds.study.iitm.ac.in"
 ALLOWED_ORIGIN = "https://dash-qguqg2.example.com"
 
 app = FastAPI()
